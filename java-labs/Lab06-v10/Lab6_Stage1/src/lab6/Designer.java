@@ -1,4 +1,4 @@
-package lab6;
+package archive;
 
 public final class Designer extends Employee {
     private static final long serialVersionUID = 1L;
