@@ -47,3 +47,4 @@ public abstract class Employee implements Serializable {
         return describeProfession() + " | ID " + id + " | " + name + " | зарплата " + salary;
     }
 }
+

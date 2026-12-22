@@ -15,3 +15,4 @@ public final class Tester extends Employee {
         return "Тестировщик (объект тестирования %s)".formatted(testObject);
     }
 }
+

@@ -57,3 +57,4 @@ public abstract class Employee implements Serializable {
                 describeProfession(messages), id, name, numberFormat.format(salary), dateFormat.format(createdAt));
     }
 }
+

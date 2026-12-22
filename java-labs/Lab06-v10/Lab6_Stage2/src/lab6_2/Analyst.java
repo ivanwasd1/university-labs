@@ -17,3 +17,4 @@ public final class Analyst extends Employee {
         return messages.getString("role.analyst").formatted(analysisArea);
     }
 }
+

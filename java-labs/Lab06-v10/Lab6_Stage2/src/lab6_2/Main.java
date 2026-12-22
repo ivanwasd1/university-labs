@@ -91,3 +91,4 @@ public class Main {
         return messages.getString("error.notFound").formatted(exception.getMessage());
     }
 }
+

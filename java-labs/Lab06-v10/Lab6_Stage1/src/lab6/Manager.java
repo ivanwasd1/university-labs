@@ -18,3 +18,4 @@ public final class Manager extends Employee {
         return "Менеджер (размер команды %s)".formatted(teamSize);
     }
 }
+

@@ -15,3 +15,4 @@ public final class Designer extends Employee {
         return "Дизайнер (инструмент %s)".formatted(designTool);
     }
 }
+

@@ -1,0 +1,6 @@
+target/
+bin/
+data/
+schedules/
+.idea/
+*.iml

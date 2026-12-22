@@ -15,3 +15,4 @@ public final class Analyst extends Employee {
         return "Аналитик (область анализа %s)".formatted(analysisArea);
     }
 }
+

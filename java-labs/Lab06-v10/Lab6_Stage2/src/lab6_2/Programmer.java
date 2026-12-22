@@ -17,3 +17,4 @@ public final class Programmer extends Employee {
         return messages.getString("role.programmer").formatted(programmingLanguage);
     }
 }
+

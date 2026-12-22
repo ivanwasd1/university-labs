@@ -17,3 +17,4 @@ public final class Tester extends Employee {
         return messages.getString("role.tester").formatted(testObject);
     }
 }
+

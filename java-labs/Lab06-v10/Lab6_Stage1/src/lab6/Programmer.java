@@ -15,3 +15,4 @@ public final class Programmer extends Employee {
         return "Программист (язык программирования %s)".formatted(programmingLanguage);
     }
 }
+

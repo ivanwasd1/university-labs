@@ -17,3 +17,4 @@ public final class Designer extends Employee {
         return messages.getString("role.designer").formatted(designTool);
     }
 }
+

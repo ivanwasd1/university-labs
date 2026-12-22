@@ -20,3 +20,4 @@ public final class Manager extends Employee {
         return messages.getString("role.manager").formatted(teamSize);
     }
 }
+
