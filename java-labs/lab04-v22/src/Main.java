@@ -22,7 +22,6 @@ public class Main {
         int height = random.nextInt(8) + 1;
         int type = random.nextInt(4);
 
-        // Сначала выбираем тип, чтобы в массив попадали и правильные фигуры.
         if (type == 0) {
             return new Quadrilateral(new Point(x, y), new Point(x + width, y),
                     new Point(x + width, y + width), new Point(x, y + width));
@@ -37,7 +36,6 @@ public class Main {
             return new Quadrilateral(new Point(x - width, y), new Point(x, y + height),
                     new Point(x + width, y), new Point(x, y - height));
         }
-        // Трапеция: основания заведомо имеют разную длину.
         return new Quadrilateral(new Point(x, y), new Point(x + width + 1, y),
                 new Point(x + width, y + height), new Point(x, y + height));
     }

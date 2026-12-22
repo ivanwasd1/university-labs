@@ -1,4 +1,4 @@
-package archive;
+package lab6;
 
 import java.io.IOException;
 import java.io.InputStream;

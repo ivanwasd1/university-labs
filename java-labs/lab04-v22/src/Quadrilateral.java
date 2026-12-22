@@ -2,7 +2,6 @@ public class Quadrilateral {
     private static final double EPS = 0.00000001;
     private final Point[] points;
 
-    // Вершины передаются по порядку обхода границы.
     public Quadrilateral(Point a, Point b, Point c, Point d) {
         points = new Point[] {a, b, c, d};
 
@@ -30,7 +29,6 @@ public class Quadrilateral {
         assert getArea() > 0 : "Площадь должна быть положительной";
     }
 
-    // Векторное произведение AB и AC.
     private double cross(Point a, Point b, Point c) {
         return (b.getX() - a.getX()) * (c.getY() - a.getY())
              - (b.getY() - a.getY()) * (c.getX() - a.getX());
@@ -42,7 +40,6 @@ public class Quadrilateral {
     }
 
     public double getArea() {
-        // Сумма ориентированных площадей треугольников ABC и ACD.
         return Math.abs(cross(points[0], points[1], points[2])
                       + cross(points[0], points[2], points[3])) / 2;
     }
@@ -67,7 +64,6 @@ public class Quadrilateral {
             if (Math.abs(a.distanceTo(b) - firstSide) > EPS) {
                 equalSides = false;
             }
-            // Скалярное произведение BA и BC равно нулю при прямом угле.
             double dot = (a.getX() - b.getX()) * (c.getX() - b.getX())
                        + (a.getY() - b.getY()) * (c.getY() - b.getY());
             if (Math.abs(dot) > EPS) {

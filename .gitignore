@@ -1,0 +1,47 @@
+cat << 'EOF' > .gitignore
+# --- Windows / WSL / macOS ---
+*:Zone.Identifier
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Редакторы и IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+.ipynb_checkpoints/
+
+# --- C / C++ ---
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# --- Java ---
+*.class
+*.jar
+*.war
+
+# --- Node.js / Web ---
+node_modules/
+dist/
+build/
+.next/
+
+# --- Логи и временные файлы ---
+*.log
+*.tmp
+*.temp
+EOF
